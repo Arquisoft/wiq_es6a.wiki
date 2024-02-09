@@ -5,6 +5,7 @@
 * Se plantea mantener el uso de React del modelo pero se verá más adelante
 * Se plantea la implementación de una arquitectura de microservicios que se desarrolla más adelante
 * Rectificación de sistema de vistas de la aplicación
+* Organizamos el uso de git planificando hacer una rama por microservicio y subramas para cada participante del grupo que trabaje en ese microservicio
 
 
 ## Microservicios 
