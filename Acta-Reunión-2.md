@@ -26,3 +26,18 @@ Este es el diagrama de vistas que hemos planteado para el funcionamiento base de
 * Una vista de juegos
 * Una vista para la visualización de tus datos de usuario que conecta con tu historial de preguntas
 * Una vista para la búsqueda de usuarios para visualizar sus estadísticas
+
+## Reparto de trabajo
+El trabajo fundamental de esta semana será la documentación, nos repartimos las partes fundamentales de la misma para dejarlas desarrolladas
+1. Introduction and Goals : Sara
+2. Architecture Constraints : Álvaro
+3. System Scope and Context : Sara
+4. Solution Strategy : Álvaro
+5. Building Block View : Ángel
+6. Runtime View : Ángel
+7. Deployment View : Óscar
+8. Cross-cutting Concepts : Óscar
+9. Architecture Decisions : Eloy
+10. Quality Requirements : Ben
+11. Risks and Technical Debts : Ben
+12. Glossary : Eloy
