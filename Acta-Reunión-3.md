@@ -23,4 +23,4 @@
 ## Trabajo semanal
 * Hacer lo que nos falte de documentación (asegurarnos de que está en el formato correcto): Todos
 * Plantear la vista Main: Sara (base)
-** El resto plantea lo que debería llevar el prototipo de Main
+* El resto plantea lo que debería llevar el prototipo de Main
